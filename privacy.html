@@ -15,6 +15,7 @@
             --border: #e2e8f0;
             --accent: #e63946;
         }
+
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
             line-height: 1.6;
@@ -23,11 +24,13 @@
             margin: 0;
             padding: 0;
         }
+
         .container {
             max-width: 800px;
             margin: 40px auto;
             padding: 0 24px;
         }
+
         .card {
             background-color: var(--bg-card);
             border: 1px solid var(--border);
@@ -35,12 +38,14 @@
             padding: 40px;
             box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
         }
+
         header {
             border-bottom: 2px solid var(--primary-light);
             padding-bottom: 24px;
             margin-bottom: 32px;
             text-align: center;
         }
+
         .logo {
             display: inline-flex;
             align-items: center;
@@ -53,12 +58,14 @@
             font-size: 32px;
             margin-bottom: 16px;
         }
+
         h1 {
             color: var(--text-dark);
             margin: 0;
             font-size: 28px;
             font-weight: 800;
         }
+
         h2 {
             color: var(--text-dark);
             font-size: 20px;
@@ -68,6 +75,22 @@
             border-left: 4px solid var(--primary);
             padding-left: 12px;
         }
+
+        p {
+            margin-top: 0;
+            margin-bottom: 16px;
+        }
+
+        ul {
+            margin-top: 0;
+            margin-bottom: 24px;
+            padding-left: 24px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
         .disclaimer-box {
             background-color: #fffbeb;
             border: 1px solid #fef3c7;
@@ -76,6 +99,7 @@
             margin-top: 24px;
             margin-bottom: 24px;
         }
+
         .disclaimer-title {
             color: #b45309;
             font-weight: 700;
@@ -83,11 +107,32 @@
             text-transform: uppercase;
             letter-spacing: 0.05em;
             margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
         }
+
         .disclaimer-text {
             color: #78350f;
             font-size: 13px;
             margin: 0;
+        }
+
+        .footer-text {
+            text-align: center;
+            font-size: 12px;
+            color: #94a3b8;
+            margin-top: 40px;
+        }
+
+        a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        a:hover {
+            text-decoration: underline;
         }
     </style>
 </head>
@@ -100,20 +145,57 @@
                 <p style="color: var(--primary); font-weight: 600; margin-top: 8px; margin-bottom: 0;">Lupus Diary</p>
                 <p style="font-size: 13px; color: #94a3b8; margin-top: 4px; margin-bottom: 0;">Last Updated: July 2026</p>
             </header>
+
             <div class="disclaimer-box">
                 <div class="disclaimer-title">⚠️ MEDICAL DISCLAIMER</div>
                 <p class="disclaimer-text">
-                    Lupus Diary provides symptoms tracking and clinical reporting services for informational purposes only. It does not provide medical advice, diagnosis, or treatment. Always seek the advice of your physician.
+                    Lupus Diary provides symptoms tracking and clinical reporting services for informational purposes only. It does not provide medical advice, diagnosis, or treatment. The content, trend reports, and charts are not intended to be a substitute for professional medical advice, diagnosis, or treatment. Always seek the advice of your physician or other qualified health provider with any questions you may have regarding a medical condition.
                 </p>
             </div>
+
+            <p>Welcome to <strong>Lupus Diary</strong>. Your privacy is critically important to us. This Privacy Policy describes how we collect, use, and safeguard your personal and health-related information when you use our mobile application.</p>
+
             <h2>1. Information We Collect</h2>
-            <p>We collect your email address for account sync and your symptom/medication logs to provide the diary features.</p>
-            <h2>2. Data Storage</h2>
-            <p>Your data is securely stored and synced using CatDoes Cloud (Supabase) with industry-standard encryption.</p>
-            <h2>3. Your Rights</h2>
-            <p>You can export your data as a PDF or permanently delete your account and all data at any time from the Profile screen.</p>
-            <h2>4. Contact Us</h2>
-            <p>Email: <a href="mailto:info@creationsbylyssa.com">info@creationsbylyssa.com</a></p>
+            <p>To provide a high-quality symptoms logging experience, Lupus Diary collects and processes the following categories of information:</p>
+            <ul>
+                <li><strong>Account Information:</strong> Your email address and login credentials when you create an account to authorize app access and secure your subscription status in the cloud.</li>
+                <li><strong>Local Symptom Logs:</strong> Daily symptom severity, malar rash flare-ups, joint pain indicators, photosensitivity triggers, pain scales, fatigue levels, and any personal diary notes or patterns you choose to record. <strong>These logs are stored exclusively on your device.</strong></li>
+                <li><strong>Local Medication Records:</strong> Detailed logs of medications, dosages, and times taken, designed to help you identify treatments correlating with your flare-ups. <strong>These records are stored exclusively on your device.</strong></li>
+                <li><strong>Usage & Device Info:</strong> Basic diagnostic data and error logs processed via CatDoes Watch to ensure the application's stability and performance.</li>
+            </ul>
+
+            <h2>2. Data Storage & Hosting (Cloud Login + Local Data)</h2>
+            <p>We use a secure hybrid "Cloud Login + Local Data" architecture to protect your privacy:</p>
+            <ul>
+                <li><strong>Cloud-Based Authentication & Subscriptions:</strong> Your account email, password, and premium subscription details are securely managed and hosted in the cloud using <strong>CatDoes Cloud (Supabase)</strong>. This allows secure access, login verification, and premium feature synchronization.</li>
+                <li><strong>Device-Exclusive Health Data:</strong> All health-related records—including your daily symptom logs, pain scales, fatigue logs, rash/joint pain severity, and medication tracking—are stored <strong>EXCLUSIVELY on your physical device</strong> using an on-device SQLite database. This health data is <strong>never</strong> transmitted to our servers, is not stored in CatDoes Cloud (Supabase), and is completely inaccessible to the developers or any third parties. Your health data stays in your hands, on your device.</li>
+            </ul>
+
+            <h2>3. How We Use Your Data</h2>
+            <p>Lupus Diary uses your information solely to:</p>
+            <ul>
+                <li>Provide, run, and maintain the symptoms diary features.</li>
+                <li>Generate clinical PDF reports and trends charts to help you and your Rheumatologist visualize health patterns.</li>
+                <li>Offer premium subscription status, tracking capabilities, and calendar views.</li>
+                <li>Improve the application's performance and security based on diagnostics.</li>
+            </ul>
+            <p>We do not sell, trade, or rent your personal health data to third parties, advertising networks, or pharmaceutical companies.</p>
+
+            <h2>4. Your Rights & Account Deletion</h2>
+            <p>We believe you should have complete ownership and control over your health history. At any time, you can exercise the following rights directly in the app:</p>
+            <ul>
+                <li><strong>Access and Export:</strong> You can download or export your complete symptom log and medication history as a PDF report directly from your Profile screen.</li>
+                <li><strong>Account Deletion:</strong> You have the right to permanently erase your data. By navigating to the <strong>Danger Zone</strong> on your Profile screen and selecting "Delete Account Permanently," your account and premium subscription status will be immediately and irreversibly purged from CatDoes Cloud (Supabase). Your locally stored symptom logs and medication records can be cleared by deleting the app or purging app data from your device settings.</li>
+            </ul>
+
+            <h2>5. Contact Us</h2>
+            <p>If you have any questions or concerns about this Privacy Policy, please reach out to us at:</p>
+            <p style="font-weight: bold; background-color: var(--primary-light); padding: 12px; border-radius: 12px; display: inline-block;">
+                Email: <a href="mailto:info@creationsbylyssa.com">info@creationsbylyssa.com</a>
+            </p>
+        </div>
+        <div class="footer-text">
+            &copy; 2026 Lupus Diary. All rights reserved.
         </div>
     </div>
 </body>
